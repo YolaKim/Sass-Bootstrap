@@ -1,0 +1,78 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: radial-gradient(circle at top left, rgba(242, 196, 71, 0.1), transparent), radial-gradient(circle at bottom right, rgba(116, 5, 128, 0.1), transparent), #fcfcfc;
+  color: #212529;
+  scroll-behavior: smooth;
+  min-height: 100vh;
+}
+
+.sticky-top {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 2px solid transparent;
+  -o-border-image: linear-gradient(135deg, #F2C447 0%, #F76218 25%, #FF1D68 50%, #B10065 75%, #740580 100%);
+     border-image: linear-gradient(135deg, #F2C447 0%, #F76218 25%, #FF1D68 50%, #B10065 75%, #740580 100%);
+  border-image-slice: 1;
+}
+
+.nav-link {
+  color: #64748b;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: #F76218;
+  transform: scale(1.05);
+}
+.nav-link.active {
+  background: linear-gradient(135deg, #F2C447 0%, #F76218 25%, #FF1D68 50%, #B10065 75%, #740580 100%) !important;
+  color: white !important;
+  box-shadow: 0 4px 15px rgba(255, 29, 104, 0.4);
+}
+
+.card {
+  border: none;
+  border-radius: 16px;
+  background: #ffffff;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(247, 98, 24, 0.2);
+}
+.card .card-title {
+  color: #B10065;
+  font-weight: 700;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #F2C447 0%, #F76218 25%, #FF1D68 50%, #B10065 75%, #740580 100%);
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(177, 0, 101, 0.4);
+  opacity: 0.9;
+}
+
+.list-group-item {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border-left: 4px solid transparent;
+}
+.list-group-item:hover {
+  background-color: #f1f5f9;
+  border-left-color: #FF1D68;
+  padding-left: 1.5rem;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 40px 0;
+  background:linear-gradient(  135deg, #F2C447 0%, #F76218 25%, #FF1D68 50%, #B10065 75%, #740580 100%);
+  color: #fff;
+  font-size: 0.9rem;
+}/*# sourceMappingURL=main.css.map */
